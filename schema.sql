@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS backups (
+  id   TEXT PRIMARY KEY,
+  data TEXT NOT NULL,
+  ts   INTEGER NOT NULL
+);
